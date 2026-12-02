@@ -1,0 +1,214 @@
+[-1796214353090801920.000s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[-1796214353090801920.000s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x772bf2e779d0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x772bf2e9ee40>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x772bf2e9ee40>>)
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[-1796214353090801920.000s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/stalker/help1/pyHere/test assignment/task3_ros2'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_interfaces) by extension 'ignore'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_interfaces) by extension 'ignore_ament_install'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_interfaces) by extensions ['colcon_pkg']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_interfaces) by extension 'colcon_pkg'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_interfaces) by extensions ['colcon_meta']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_interfaces) by extension 'colcon_meta'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_interfaces) by extensions ['ros']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_interfaces) by extension 'ros'
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.package_identification:Package 'src/gps_interfaces' with type 'ros.ament_cmake' and name 'gps_interfaces'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_publisher) by extensions ['ignore', 'ignore_ament_install']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_publisher) by extension 'ignore'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_publisher) by extension 'ignore_ament_install'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_publisher) by extensions ['colcon_pkg']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_publisher) by extension 'colcon_pkg'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_publisher) by extensions ['colcon_meta']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_publisher) by extension 'colcon_meta'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_publisher) by extensions ['ros']
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_publisher) by extension 'ros'
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.package_identification:Package 'src/gps_publisher' with type 'ros.ament_python' and name 'gps_publisher'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[-1796214353090801920.000s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 194 installed packages in /opt/ros/lyrical
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_interfaces' build argument 'cmake_args' from command line to 'None'
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_interfaces' build argument 'cmake_target' from command line to 'None'
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.verb:Building package 'gps_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces', 'merge_install': False, 'path': '/home/stalker/help1/pyHere/test assignment/task3_ros2/src/gps_interfaces', 'symlink_install': True, 'test_result_base': None}
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_publisher' build argument 'cmake_args' from command line to 'None'
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_publisher' build argument 'cmake_target' from command line to 'None'
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_publisher' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_publisher' build argument 'cmake_clean_cache' from command line to 'False'
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_publisher' build argument 'cmake_clean_first' from command line to 'False'
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_publisher' build argument 'cmake_force_configure' from command line to 'False'
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_publisher' build argument 'ament_cmake_args' from command line to 'None'
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_publisher' build argument 'catkin_cmake_args' from command line to 'None'
+[-1796214353090801920.000s] Level 5:colcon.colcon_core.verb:set package 'gps_publisher' build argument 'catkin_skip_building_tests' from command line to 'False'
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.verb:Building package 'gps_publisher' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher', 'merge_install': False, 'path': '/home/stalker/help1/pyHere/test assignment/task3_ros2/src/gps_publisher', 'symlink_install': True, 'test_result_base': None}
+[-1796214353090801920.000s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[-1796214353090801920.000s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[-1796214353090801920.000s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/stalker/help1/pyHere/test assignment/task3_ros2/src/gps_interfaces' with build type 'ament_cmake'
+[-1796214353090801920.000s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/stalker/help1/pyHere/test assignment/task3_ros2/src/gps_interfaces'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces': CMAKE_PREFIX_PATH=/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/stalker/help1/pyHere/test assignment/task3_ros2/src/gps_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/stalker/help1/pyHere/test assignment/task3_ros2/src/gps_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces': CMAKE_PREFIX_PATH=/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces -- -j16 -l16
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces -- -j16 -l16
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces': CMAKE_PREFIX_PATH=/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gps_interfaces)
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces' for CMake module files
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces' for CMake config files
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.shell:create_environment_hook('gps_interfaces', 'cmake_prefix_path')
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/cmake_prefix_path.ps1'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/cmake_prefix_path.dsv'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/cmake_prefix_path.sh'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.shell:create_environment_hook('gps_interfaces', 'ld_library_path_lib')
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/ld_library_path_lib.ps1'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/ld_library_path_lib.dsv'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/ld_library_path_lib.sh'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/bin'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/pkgconfig/gps_interfaces.pc'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.shell:create_environment_hook('gps_interfaces', 'pythonpath')
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/pythonpath.ps1'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/pythonpath.dsv'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/pythonpath.sh'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/bin'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/package.ps1'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/package.dsv'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/package.sh'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/package.bash'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/package.zsh'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/colcon-core/packages/gps_interfaces)
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gps_interfaces)
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces' for CMake module files
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces' for CMake config files
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.shell:create_environment_hook('gps_interfaces', 'cmake_prefix_path')
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/cmake_prefix_path.ps1'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/cmake_prefix_path.dsv'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/cmake_prefix_path.sh'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.shell:create_environment_hook('gps_interfaces', 'ld_library_path_lib')
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/ld_library_path_lib.ps1'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/ld_library_path_lib.dsv'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/ld_library_path_lib.sh'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/bin'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/pkgconfig/gps_interfaces.pc'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.shell:create_environment_hook('gps_interfaces', 'pythonpath')
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/pythonpath.ps1'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/pythonpath.dsv'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/hook/pythonpath.sh'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/bin'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/package.ps1'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/package.dsv'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/package.sh'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/package.bash'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/package.zsh'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/colcon-core/packages/gps_interfaces)
+[-1796214353090801920.000s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/stalker/help1/pyHere/test assignment/task3_ros2/src/gps_publisher' with build type 'ament_python'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.shell:create_environment_hook('gps_publisher', 'ament_prefix_path')
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/share/gps_publisher/hook/ament_prefix_path.ps1'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/share/gps_publisher/hook/ament_prefix_path.dsv'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/share/gps_publisher/hook/ament_prefix_path.sh'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[-1796214353090801920.000s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/stalker/help1/pyHere/test assignment/task3_ros2/src/gps_publisher'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: easy_install, build_ext, symlink_data, extract_messages, install_data, dist_info, bdist_dumb, build_py, saveopts, build_scripts, update_catalog, check, install_scripts, install, editable_wheel, rotate, setopt, build_clib, bdist_wheel, install_lib, install_headers, bdist_rpm, init_catalog, compile_catalog, alias, egg_info, clean, install_egg_info, sdist, build, bdist_egg, develop, bdist
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools 'develop' options: --egg-path, --force-installation-into-system-dir, --local-snapshots-ok, --optimize, --install-layout, --allow-hosts, --zip-ok, --find-links, --upgrade, --site-dirs, --no-find-links, --always-copy, --record, --version, --uninstall, --always-unzip, --quiet, --dry-run, --script-dir, --build-directory, --user, --no-deps, --verbose, --exclude-scripts, --editable, --prefix, --no-user-cfg, --index-url, --install-dir, --help, --multi-version
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher': AMENT_PREFIX_PATH=/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/lib/python3.14/site-packages:/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher/build --no-deps symlink_data
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.shell:create_environment_hook('gps_publisher', 'pythonpath_develop')
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher/share/gps_publisher/hook/pythonpath_develop.ps1'
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher' returned '0': AMENT_PREFIX_PATH=/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/lib/python3.14/site-packages:/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher/build --no-deps symlink_data
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher/share/gps_publisher/hook/pythonpath_develop.dsv'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher/share/gps_publisher/hook/pythonpath_develop.sh'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher' for CMake module files
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher' for CMake config files
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/lib'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/bin'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/lib/pkgconfig/gps_publisher.pc'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/lib/python3.14/site-packages'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.shell:create_environment_hook('gps_publisher', 'pythonpath')
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/share/gps_publisher/hook/pythonpath.ps1'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/share/gps_publisher/hook/pythonpath.dsv'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/share/gps_publisher/hook/pythonpath.sh'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:checking '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/bin'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gps_publisher)
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/share/gps_publisher/package.ps1'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/share/gps_publisher/package.dsv'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/share/gps_publisher/package.sh'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/share/gps_publisher/package.bash'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating package script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/share/gps_publisher/package.zsh'
+[-1796214353090801920.000s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/share/colcon-core/packages/gps_publisher)
+[-1796214353090801920.000s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[-1796214353090801920.000s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[-1796214353090801920.000s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[-1796214353090801920.000s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[-1796214353090801920.000s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[-1796214353090801920.000s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[-1796214353090801920.000s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/local_setup.ps1'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/_local_setup_util_ps1.py'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/setup.ps1'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/local_setup.sh'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/_local_setup_util_sh.py'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/setup.sh'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/local_setup.bash'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/setup.bash'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/local_setup.zsh'
+[-1796214353090801920.000s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/setup.zsh'

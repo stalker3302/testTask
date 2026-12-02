@@ -1,0 +1,12 @@
+## rtsp_stream.py
+Самодостатній скрипт: перевіряє залежності GStreamer і запускає RTSP-сервер
+з тестовим сигналом 640×480@30fps (камера не потрібна).
+Запуск: `python3 rtsp_stream.py`
+Потік: `rtsp://localhost:8554/test`
+для картиночки
+ffplay rtsp://localhost:8554/test
+
+## Залежності
+`sudo apt install python3-gi gir1.2-gst-rtsp-server-1.0 gstreamer1.0-plugins-ugly gstreamer1.0-plugins-good ffmpeg`
+(скрипт сам перевіряє наявність і підказує команду, якщо чогось немає)
+

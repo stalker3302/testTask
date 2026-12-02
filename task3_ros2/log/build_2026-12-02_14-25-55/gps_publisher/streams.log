@@ -1,0 +1,24 @@
+[0.679s] Invoking command in '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher': AMENT_PREFIX_PATH=/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/lib/python3.14/site-packages:/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher/build --no-deps symlink_data
+[0.785s] /usr/lib/python3/dist-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[0.785s]   warnings.warn(msg)
+[0.865s] running develop
+[0.961s] running egg_info
+[0.972s] creating gps_publisher.egg-info
+[0.972s] writing gps_publisher.egg-info/PKG-INFO
+[0.972s] writing dependency_links to gps_publisher.egg-info/dependency_links.txt
+[0.972s] writing entry points to gps_publisher.egg-info/entry_points.txt
+[0.972s] writing requirements to gps_publisher.egg-info/requires.txt
+[0.972s] writing top-level names to gps_publisher.egg-info/top_level.txt
+[0.972s] writing manifest file 'gps_publisher.egg-info/SOURCES.txt'
+[0.994s] reading manifest file 'gps_publisher.egg-info/SOURCES.txt'
+[0.994s] writing manifest file 'gps_publisher.egg-info/SOURCES.txt'
+[1.005s] running build_ext
+[1.005s] Creating /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/lib/python3.14/site-packages/gps-publisher.egg-link (link to .)
+[1.006s] Installing gps_node script to /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/lib/gps_publisher
+[1.006s] 
+[1.006s] Installed /home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher
+[1.006s] running symlink_data
+[1.006s] creating /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/share/ament_index/resource_index/packages
+[1.006s] symbolically linking /home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher/resource/gps_publisher -> /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/share/ament_index/resource_index/packages
+[1.006s] symbolically linking /home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher/package.xml -> /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/share/gps_publisher
+[1.026s] Invoked command in '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher' returned '0': AMENT_PREFIX_PATH=/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_publisher/lib/python3.14/site-packages:/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_publisher/build --no-deps symlink_data

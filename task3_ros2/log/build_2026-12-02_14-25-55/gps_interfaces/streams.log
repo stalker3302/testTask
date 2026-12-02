@@ -1,0 +1,215 @@
+[0.009s] Invoking command in '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces': CMAKE_PREFIX_PATH=/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/stalker/help1/pyHere/test assignment/task3_ros2/src/gps_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces
+[0.032s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.032s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.032s]   CMake.
+[0.033s] 
+[0.033s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.033s]   to tell CMake that the project requires at least <min> but has been updated
+[0.033s]   to work with policies introduced by <max> or earlier.
+[0.033s] 
+[0.033s] [0m
+[0.103s] -- The C compiler identification is GNU 15.2.0
+[0.189s] -- The CXX compiler identification is GNU 15.2.0
+[0.197s] -- Detecting C compiler ABI info
+[0.268s] -- Detecting C compiler ABI info - done
+[0.281s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.281s] -- Detecting C compile features
+[0.281s] -- Detecting C compile features - done
+[0.294s] -- Detecting CXX compiler ABI info
+[0.368s] -- Detecting CXX compiler ABI info - done
+[0.380s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.380s] -- Detecting CXX compile features
+[0.381s] -- Detecting CXX compile features - done
+[0.391s] -- Found ament_cmake: 2.8.8 (/opt/ros/lyrical/share/ament_cmake/cmake)
+[0.565s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.589s] -- Found rosidl_default_generators: 1.8.1 (/opt/ros/lyrical/share/rosidl_default_generators/cmake)
+[0.593s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.627s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.658s] -- Found rosidl_adapter: 5.2.1 (/opt/ros/lyrical/share/rosidl_adapter/cmake)
+[0.750s] -- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter
+[1.331s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.706s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.992s] -- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter Development NumPy Development.Module Development.Embed
+[2.032s] -- Found Python3: /usr/bin/python3 (found version "3.14.4") found components: Interpreter
+[2.047s] -- Configuring done (2.0s)
+[2.077s] -- Generating done (0.0s)
+[2.087s] -- Build files have been written to: /home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces
+[2.093s] Invoked command in '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/stalker/help1/pyHere/test assignment/task3_ros2/src/gps_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces
+[2.094s] Invoking command in '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces': CMAKE_PREFIX_PATH=/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces -- -j16 -l16
+[2.135s] [  2%] [1m[34mGenerating type hashes for ROS interfaces[0m
+[2.260s] [  2%] Built target gps_interfaces__rosidl_generator_type_description
+[2.268s] [  5%] [1m[34mGenerating C code for ROS interfaces[0m
+[2.276s] [  8%] [1m[34mGenerating C++ code for ROS interfaces[0m
+[2.277s] [ 11%] [1m[34mGenerating Rust code for ROS interfaces[0m
+[2.426s] [ 11%] Built target gps_interfaces__rs
+[2.439s] [ 11%] Built target gps_interfaces__cpp
+[2.448s] [ 14%] [32mBuilding C object CMakeFiles/gps_interfaces__rosidl_generator_c.dir/rosidl_generator_c/gps_interfaces/msg/detail/gps_position__functions.c.o[0m
+[2.448s] [ 17%] [32mBuilding C object CMakeFiles/gps_interfaces__rosidl_generator_c.dir/rosidl_generator_c/gps_interfaces/msg/detail/gps_position__description.c.o[0m
+[2.449s] [ 20%] [32mBuilding C object CMakeFiles/gps_interfaces__rosidl_generator_c.dir/rosidl_generator_c/gps_interfaces/msg/detail/gps_position__type_support.c.o[0m
+[2.491s] [ 22%] [1m[32mLinking C shared library libgps_interfaces__rosidl_generator_c.so[0m
+[2.522s] [ 22%] Built target gps_interfaces__rosidl_generator_c
+[2.530s] [ 25%] [1m[34mGenerating C++ introspection for ROS interfaces[0m
+[2.530s] [ 28%] [1m[34mGenerating C++ type support dispatch for ROS interfaces[0m
+[2.530s] [ 31%] [1m[34mGenerating C type support for eProsima Fast-RTPS[0m
+[2.530s] [ 34%] [1m[34mGenerating C introspection for ROS interfaces[0m
+[2.530s] [ 37%] [1m[34mGenerating C type support dispatch for ROS interfaces[0m
+[2.675s] [ 40%] [32mBuilding CXX object CMakeFiles/gps_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/gps_interfaces/msg/gps_position__type_support.cpp.o[0m
+[2.675s] [ 42%] [32mBuilding CXX object CMakeFiles/gps_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/gps_interfaces/msg/gps_position__type_support.cpp.o[0m
+[2.688s] [ 45%] [32mBuilding CXX object CMakeFiles/gps_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/gps_interfaces/msg/detail/gps_position__type_support.cpp.o[0m
+[2.690s] [ 48%] [32mBuilding C object CMakeFiles/gps_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/gps_interfaces/msg/detail/gps_position__type_support.c.o[0m
+[2.709s] [ 51%] [32mBuilding CXX object CMakeFiles/gps_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/gps_interfaces/msg/detail/gps_position__type_support_c.cpp.o[0m
+[2.714s] [ 54%] [1m[32mLinking CXX shared library libgps_interfaces__rosidl_typesupport_c.so[0m
+[2.720s] [ 57%] [1m[32mLinking C shared library libgps_interfaces__rosidl_typesupport_introspection_c.so[0m
+[2.746s] [ 57%] Built target gps_interfaces__rosidl_typesupport_introspection_c
+[2.747s] [ 57%] Built target gps_interfaces__rosidl_typesupport_c
+[3.021s] [ 60%] [1m[32mLinking CXX shared library libgps_interfaces__rosidl_typesupport_cpp.so[0m
+[3.028s] [ 62%] [1m[32mLinking CXX shared library libgps_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[3.056s] [ 62%] Built target gps_interfaces__rosidl_typesupport_cpp
+[3.061s] [ 62%] Built target gps_interfaces__rosidl_typesupport_introspection_cpp
+[3.126s] [ 65%] [1m[32mLinking CXX shared library libgps_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[3.163s] [ 65%] Built target gps_interfaces__rosidl_typesupport_fastrtps_c
+[3.170s] [ 68%] [1m[34mGenerating C++ type support for eProsima Fast-RTPS[0m
+[3.343s] [ 71%] [32mBuilding CXX object CMakeFiles/gps_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/gps_interfaces/msg/detail/dds_fastrtps/gps_position__type_support.cpp.o[0m
+[3.778s] [ 74%] [1m[32mLinking CXX shared library libgps_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[3.828s] [ 74%] Built target gps_interfaces__rosidl_typesupport_fastrtps_cpp
+[3.844s] [ 74%] Built target gps_interfaces
+[3.860s] [ 77%] [1m[34mGenerating Python code for ROS interfaces[0m
+[4.060s] [ 77%] Built target gps_interfaces__py
+[4.075s] [ 80%] [32mBuilding C object CMakeFiles/gps_interfaces__rosidl_generator_py.dir/rosidl_generator_py/gps_interfaces/msg/_gps_position_s.c.o[0m
+[4.080s] [ 80%] Built target ament_cmake_python_sync_gps_interfaces
+[4.186s] [ 82%] [1m[32mLinking C shared library libgps_interfaces__rosidl_generator_py.so[0m
+[4.217s] [ 82%] Built target gps_interfaces__rosidl_generator_py
+[4.228s] running egg_info
+[4.234s] [ 88%] [32mBuilding C object CMakeFiles/gps_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/gps_interfaces/_gps_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[4.234s] [ 88%] [32mBuilding C object CMakeFiles/gps_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/gps_interfaces/_gps_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[4.234s] [ 91%] [32mBuilding C object CMakeFiles/gps_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/gps_interfaces/_gps_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[4.239s] creating gps_interfaces.egg-info
+[4.239s] writing gps_interfaces.egg-info/PKG-INFO
+[4.239s] writing dependency_links to gps_interfaces.egg-info/dependency_links.txt
+[4.240s] writing top-level names to gps_interfaces.egg-info/top_level.txt
+[4.240s] writing manifest file 'gps_interfaces.egg-info/SOURCES.txt'
+[4.274s] reading manifest file 'gps_interfaces.egg-info/SOURCES.txt'
+[4.274s] writing manifest file 'gps_interfaces.egg-info/SOURCES.txt'
+[4.297s] [ 91%] Built target ament_cmake_python_build_gps_interfaces_egg
+[4.309s] [ 94%] [1m[32mLinking C shared module rosidl_generator_py/gps_interfaces/gps_interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[4.309s] [ 97%] [1m[32mLinking C shared module rosidl_generator_py/gps_interfaces/gps_interfaces_s__rosidl_typesupport_c.so[0m
+[4.313s] [100%] [1m[32mLinking C shared module rosidl_generator_py/gps_interfaces/gps_interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[4.333s] [100%] Built target gps_interfaces_s__rosidl_typesupport_c
+[4.334s] [100%] Built target gps_interfaces_s__rosidl_typesupport_introspection_c
+[4.339s] [100%] Built target gps_interfaces_s__rosidl_typesupport_fastrtps_c
+[4.350s] Invoked command in '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces -- -j16 -l16
+[4.357s] Invoking command in '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces': CMAKE_PREFIX_PATH=/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces
+[4.362s] -- Install configuration: ""
+[4.363s] -- Execute custom install script
+[4.363s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/ament_index/resource_index/rosidl_interfaces/gps_interfaces
+[4.370s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/msg/GpsPosition.json
+[4.377s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/detail/gps_position__functions.h
+[4.383s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/detail/gps_position__struct.h
+[4.389s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/detail/gps_position__type_support.h
+[4.394s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/gps_position.h
+[4.400s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/rosidl_generator_c__visibility_control.h
+[4.408s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/environment/library_path.sh
+[4.416s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/environment/library_path.dsv
+[4.424s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/detail/gps_position__rosidl_typesupport_fastrtps_c.h
+[4.431s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[4.438s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/detail/gps_position__rosidl_typesupport_introspection_c.h
+[4.445s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[4.452s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/detail/gps_position__builder.hpp
+[4.458s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/detail/gps_position__struct.hpp
+[4.465s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/detail/gps_position__traits.hpp
+[4.471s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/detail/gps_position__type_support.hpp
+[4.477s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/gps_position.hpp
+[4.484s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[4.491s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/detail/gps_position__rosidl_typesupport_fastrtps_cpp.hpp
+[4.497s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[4.503s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/include/gps_interfaces/gps_interfaces/msg/detail/gps_position__rosidl_typesupport_introspection_cpp.hpp
+[4.510s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/environment/pythonpath.sh
+[4.517s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/environment/pythonpath.dsv
+[4.524s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/gps_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[4.532s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/gps_interfaces_s__rosidl_typesupport_introspection_c.so
+[4.538s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/gps_interfaces_s__rosidl_typesupport_c.so
+[4.545s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/rust/Cargo.toml
+[4.551s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/rust/build.rs
+[4.558s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/rust/src/lib.rs
+[4.564s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/rust/src/msg.rs
+[4.571s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/rust/src/msg/rmw.rs
+[4.577s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/msg/GpsPosition.idl
+[4.584s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/msg/GpsPosition.msg
+[4.591s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/ament_index/resource_index/package_run_dependencies/gps_interfaces
+[4.596s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/ament_index/resource_index/parent_prefix_path/gps_interfaces
+[4.602s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/environment/ament_prefix_path.sh
+[4.609s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/environment/ament_prefix_path.dsv
+[4.616s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/environment/path.sh
+[4.624s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/environment/path.dsv
+[4.631s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/local_setup.bash
+[4.637s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/local_setup.fish
+[4.644s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/local_setup.sh
+[4.651s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/local_setup.zsh
+[4.657s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/local_setup.dsv
+[4.664s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/package.dsv
+[4.670s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/ament_index/resource_index/packages/gps_interfaces
+[4.677s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces-0.1.0-py3.14.egg-info/PKG-INFO
+[4.684s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces-0.1.0-py3.14.egg-info/SOURCES.txt
+[4.690s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces-0.1.0-py3.14.egg-info/dependency_links.txt
+[4.697s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces-0.1.0-py3.14.egg-info/top_level.txt
+[4.703s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/__init__.py
+[4.710s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/_gps_interfaces_s.ep.rosidl_typesupport_c.c
+[4.719s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/_gps_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[4.726s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/_gps_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[4.734s] -- Up-to-date symlink: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/gps_interfaces_s__rosidl_typesupport_c.so
+[4.734s] -- Up-to-date symlink: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/gps_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[4.734s] -- Up-to-date symlink: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/gps_interfaces_s__rosidl_typesupport_introspection_c.so
+[4.734s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/msg/__init__.py
+[4.741s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/msg/_gps_position.py
+[4.749s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/msg/_gps_position_s.c
+[4.756s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/py.typed
+[4.763s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/rosidl_cmake-extras.cmake
+[4.771s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[4.777s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[4.784s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[4.791s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[4.798s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[4.805s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[4.813s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[4.819s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/gps_interfacesConfig.cmake
+[4.827s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/gps_interfacesConfig-version.cmake
+[4.834s] -- Symlinking: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/package.xml
+[4.840s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/libgps_interfaces__rosidl_generator_c.so
+[4.841s] -- Set non-toolchain portion of runtime path of "/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/libgps_interfaces__rosidl_generator_c.so" to ""
+[4.841s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/libgps_interfaces__rosidl_typesupport_fastrtps_c.so
+[4.841s] -- Set non-toolchain portion of runtime path of "/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/libgps_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[4.841s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/libgps_interfaces__rosidl_typesupport_introspection_c.so
+[4.842s] -- Set non-toolchain portion of runtime path of "/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/libgps_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[4.842s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/libgps_interfaces__rosidl_typesupport_c.so
+[4.842s] -- Set non-toolchain portion of runtime path of "/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/libgps_interfaces__rosidl_typesupport_c.so" to ""
+[4.842s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/libgps_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[4.843s] -- Set non-toolchain portion of runtime path of "/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/libgps_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[4.843s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/libgps_interfaces__rosidl_typesupport_introspection_cpp.so
+[4.843s] -- Set non-toolchain portion of runtime path of "/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/libgps_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[4.843s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/libgps_interfaces__rosidl_typesupport_cpp.so
+[4.844s] -- Set non-toolchain portion of runtime path of "/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/libgps_interfaces__rosidl_typesupport_cpp.so" to ""
+[4.844s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/libgps_interfaces__rosidl_generator_py.so
+[4.844s] -- Set non-toolchain portion of runtime path of "/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/libgps_interfaces__rosidl_generator_py.so" to ""
+[4.844s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/export_gps_interfaces__rosidl_generator_cExport.cmake
+[4.844s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/export_gps_interfaces__rosidl_generator_cExport-noconfig.cmake
+[4.844s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/export_gps_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[4.844s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/export_gps_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[4.845s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/gps_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[4.845s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/gps_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[4.845s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/gps_interfaces__rosidl_typesupport_cExport.cmake
+[4.845s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/gps_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[4.845s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/export_gps_interfaces__rosidl_generator_cppExport.cmake
+[4.845s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/export_gps_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[4.845s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/export_gps_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[4.846s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/gps_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[4.846s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/gps_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[4.846s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/gps_interfaces__rosidl_typesupport_cppExport.cmake
+[4.846s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/gps_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[4.846s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/export_gps_interfaces__rosidl_generator_pyExport.cmake
+[4.846s] -- Installing: /home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/share/gps_interfaces/cmake/export_gps_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[4.880s] Listing '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces'...
+[4.880s] Compiling '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/__init__.py'...
+[4.881s] Listing '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/msg'...
+[4.881s] Compiling '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/msg/__init__.py'...
+[4.881s] Compiling '/home/stalker/help1/pyHere/test assignment/task3_ros2/install/gps_interfaces/lib/python3.14/site-packages/gps_interfaces/msg/_gps_position.py'...
+[4.887s] Invoked command in '/home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/lyrical DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/stalker/help1/pyHere/test assignment/task3_ros2/build/gps_interfaces
